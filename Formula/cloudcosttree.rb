@@ -9,21 +9,21 @@ class Cloudcosttree < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.27/cloudcosttree-darwin-arm64"
-      sha256 "067f3e29c2db50d29349b6c64ba429d31c5b818c282a6ca4ee9b295c28e6ddc0"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.28/cloudcosttree-darwin-arm64"
+      sha256 "0de8609b84d9eb5d29e84e14d9d45b66232b1fa5a8b8b62606022058f7d1bfb0"
     else
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.27/cloudcosttree-darwin-amd64"
-      sha256 "f19027ed4d1a3c5a72f44c01f6b82524e7f448629dd4b43e3c3074bacb7220bb"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.28/cloudcosttree-darwin-amd64"
+      sha256 "df5ca530ac0908a467b7e410e465c0e2e07b727817dfb94fbc5372be73387d32"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.27/cloudcosttree-linux-arm64"
-      sha256 "1c1255d3fa06407d4a2c43c30742396c363a5e59655c7f1064e15cb9eb3c56ed"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.28/cloudcosttree-linux-arm64"
+      sha256 "e95f205703c6049117e563ebbcb759eaf29f34efab6860b27e6670778bff5d84"
     else
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.27/cloudcosttree-linux-amd64"
-      sha256 "722c9cec95e743c6a8eaa53211392350158583c199b383e93853167573198458"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.28/cloudcosttree-linux-amd64"
+      sha256 "8c93dc72fdea1d95b7571fe0076f0b5bc83c0bd5a84e4b66e4d03430b3bc7b3b"
     end
   end
 
@@ -41,7 +41,7 @@ class Cloudcosttree < Formula
   # box" point of bundling it. This is a personal tap, not a homebrew-core
   # submission, so this style warning doesn't block anything.
   resource "prices" do
-    url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.27/prices.json"
+    url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.28/prices.json"
     sha256 "d3f5b8de85d1dcdcaa131b7b7fbd23258a6917247c59dbab18666c76ed9be7fe"
   end
 
