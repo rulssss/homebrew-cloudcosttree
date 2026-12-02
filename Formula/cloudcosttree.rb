@@ -3,8 +3,10 @@ class Cloudcosttree < Formula
   homepage "https://cloudcosttree.com"
   # version is inferred from the release URL below (redundant to also set it
   # explicitly, per `brew audit`). :cannot_represent is Homebrew's own
-  # documented way to mark a real, intentional non-SPDX (proprietary)
-  # license, not a placeholder for "unknown."
+  # documented way to mark a license no single SPDX id describes: the
+  # official binary is the Apache-2.0 open-source core plus proprietary
+  # CloudCostTree Roots features; see
+  # https://github.com/rulssss/cloudcosttree/blob/main/LICENSE
   license :cannot_represent
 
   on_macos do
