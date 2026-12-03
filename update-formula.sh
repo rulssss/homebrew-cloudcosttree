@@ -30,7 +30,8 @@ FORMULA="Formula/cloudcosttree.rb"
 TMPDIR=$(mktemp -d)
 trap 'rm -rf "$TMPDIR"' EXIT
 
-sha() {
+sha()
+{
   local asset="$1"
   curl -fsSL -o "${TMPDIR}/${asset}" "https://github.com/${REPO}/releases/download/v${VERSION}/${asset}"
   shasum -a 256 "${TMPDIR}/${asset}" | awk '{print $1}'
