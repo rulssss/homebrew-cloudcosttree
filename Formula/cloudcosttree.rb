@@ -11,21 +11,21 @@ class Cloudcosttree < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.47/cloudcosttree-darwin-arm64"
-      sha256 "982018b2663469caf327fc909436e44f9dd3b2fad74a289f58384a4f2c8b21b0"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.48/cloudcosttree-darwin-arm64"
+      sha256 "0b9ba7455aae3b9d38467ce917a44d5f7a39dd881600bb2e6c4c96a5663d80c5"
     else
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.47/cloudcosttree-darwin-amd64"
-      sha256 "1d41092b8927963bdba00ddad8a01d2f727aed74f7045cb04754328578f21a02"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.48/cloudcosttree-darwin-amd64"
+      sha256 "cad30d2023f9d72ab47c32a748e38380da75fca0cfdabb2f1ad4a12fcd819c8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.47/cloudcosttree-linux-arm64"
-      sha256 "f2404a94af835cd77114aa45408173834b6630a06c88378073b4c6c262432168"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.48/cloudcosttree-linux-arm64"
+      sha256 "dffaa5cc0a38a02838d2a8b1896404e74eb03561962699e82204f9879ed81459"
     else
-      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.47/cloudcosttree-linux-amd64"
-      sha256 "01d5373a39cead8e1072b223cbd4b7a8826f4dc8003b3da38f0b7fbfc498be66"
+      url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.48/cloudcosttree-linux-amd64"
+      sha256 "2f112e2442903bc5b1da07c266052d9ae81afdf8c962fb4aede0d1b41f347b59"
     end
   end
 
@@ -43,8 +43,8 @@ class Cloudcosttree < Formula
   # box" point of bundling it. This is a personal tap, not a homebrew-core
   # submission, so this style warning doesn't block anything.
   resource "prices" do
-    url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.47/prices.json"
-    sha256 "51a53ef0f1ef12540219ba21be234cd4003b385391e6e1f8397b6a2e63c872d9"
+    url "https://github.com/rulssss/cloudcosttree/releases/download/v0.2.48/prices.json"
+    sha256 "50cfe6fffec0652d5b49ba9ddb93ab333ac8217e50322d41bb44c19e239714b9"
   end
 
   def install
